@@ -3,6 +3,7 @@
 镇江北固山: {lat: 32.217, lng: 119.455, region: 江苏}
 佘山: {lat: 31.096, lng: 121.191, region: 上海}
 光华楼: {lat: 31.299, lng: 121.503, region: 上海}
+武吉知马山: {lat: 1.35472, lng: 103.77639, region: 新加坡, overseas: true}
 杭州西湖北高峰: {lat: 30.253, lng: 120.098, region: 浙江}
 白云山摩星岭: {lat: 23.186, lng: 113.297, region: 广东}
 香山香炉峰: {lat: 39.990, lng: 116.179, region: 北京}
