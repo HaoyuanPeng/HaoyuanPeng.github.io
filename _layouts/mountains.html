@@ -14,7 +14,7 @@ layout: default
     {% if page.mountain_catalog %}
     <label class="mountains-filter">状态 <select id="mountains-scope"><option value="all">全部</option><option value="climbed">已登顶</option><option value="unclimbed">未登顶</option></select></label>
     {% else %}
-    <label class="mountains-filter">范围 <select id="mountains-scope"><option value="china">中国</option><option value="world">全部</option><option value="overseas">境外</option></select></label>
+    <label class="mountains-filter">范围 <select id="mountains-scope"><option value="world" selected>全部</option><option value="china">中国</option><option value="overseas">境外</option></select></label>
     {% endif %}
     <button id="mountains-reset" type="button" title="恢复地图范围" aria-label="恢复地图范围"><i class="fas fa-expand" aria-hidden="true"></i></button>
   </div>
